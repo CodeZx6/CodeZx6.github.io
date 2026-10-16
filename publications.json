@@ -1,5 +1,42 @@
 [
  {
+  "key": "zhang2026expressive",
+  "title": "Facial Expression and Behavior Modeling from Digital Avatars to Expressive Humanoid Robots: A Review",
+  "authors": [
+   "Xu Zhang",
+   "Longbing Cao"
+  ],
+  "venue": "ACM Computing Surveys",
+  "venue_type": "journal",
+  "year": 2026,
+  "online_date": "2026-10-15",
+  "cite_date": "2026/10/15",
+  "doi": "10.1145/3856804",
+  "issn": [
+   "0360-0300",
+   "1557-7341"
+  ],
+  "keywords": [
+   "digital avatar",
+   "humanoid robots",
+   "facial expression modeling",
+   "facial behavior modeling",
+   "expression control",
+   "real-time deployment",
+   "benchmarking and evaluation",
+   "human-robot interaction"
+  ],
+  "tldr": "This ACM Computing Surveys review covers facial expression and behavior modeling for digital avatars and physical humanoid robots. It analyses the virtual-to-physical gap along three axes: modeling paradigms, expression control strategies, and deployment (parameter-to-actuator mapping, calibration, real-time operation), and reviews the datasets, metrics and benchmarks for expressive humanoids.",
+  "abstract": "Endowing humanoid robots with expressive, controllable, and robust facial expressions and behaviors is essential for advancing human-like humanoid-human interaction across social, healthcare, and service domains. However, transforming the semantic richness and flexibility of virtual avatars into the mechanical, real-time, and calibration constraints of physical humanoids remains a fundamental challenge. This survey reviews facial expression and behavior modeling for both and analyzes their virtual-to-physical gaps from a deployment-oriented perspective. Our review is organized along three axes: (i) modeling paradigms, with emphasis on actuator compatibility and transferability; (ii) expression control strategies, assessed for their potential to enable robust robotic deployment; and (iii) deployment dimensions, which examine the challenges of parameter-to-actuator mapping, calibration, and real-time operation. This survey provides a critical synthesis of the trade-offs between expressive fidelity and hardware feasibility. We analyze persistent gaps between algorithmic advances and embodied realization, and review the datasets, metrics, and evaluation frameworks necessary for advancing expressive humanoids and their facial expression and behavior modeling. Finally, we identify open challenges and future research directions, including multimodal coordination, adaptive personalization, and standardized evaluation, providing guidance for next-generation expressive human-like humanoids, and systematically integrating advances in humanoid modeling with actionable deployment of humanoid facial expressions and behaviors.",
+  "zh_title": "从数字化身到表情人形机器人的面部表情与行为建模综述",
+  "links": {
+   "Curated paper list (GitHub)": "https://github.com/CodeZx6/Awesome-Expressive-Humanoid-Faces"
+  },
+  "url": "https://codezx6.github.io/papers/expressive-humanoid-faces-survey.html",
+  "bibtex": "@article{zhang2026expressive,\n  title        = {Facial Expression and Behavior Modeling from Digital Avatars to Expressive Humanoid Robots: A Review},\n  author       = {Zhang, Xu and Cao, Longbing},\n  journal      = {ACM Computing Surveys},\n  year         = {2026},\n  doi          = {10.1145/3856804},\n  issn         = {0360-0300},\n  url          = {https://doi.org/10.1145/3856804}\n}",
+  "apa": "Zhang, X., & Cao, L. (2026). Facial Expression and Behavior Modeling from Digital Avatars to Expressive Humanoid Robots: A Review. ACM Computing Surveys. https://doi.org/10.1145/3856804"
+ },
+ {
   "key": "zhang2026duet",
   "label": "DUET",
   "title": "DUET: Unified Dual-Space Emotion Control for Diffusion and Flow-Matching Driven Text-to-Speech",
