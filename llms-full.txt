@@ -42,6 +42,7 @@ Preferred citation: the BibTeX on each paper page or at https://codezx6.github.i
 
 - [publications.json](https://codezx6.github.io/publications.json): all metadata as JSON
 - [llms-full.txt](https://codezx6.github.io/llms-full.txt): abstracts, facts, results, FAQ and BibTeX for every paper
+- Markdown version of every paper page: same URL with `.md` instead of `.html` (e.g. https://codezx6.github.io/papers/duet.md)
 
 
 # Full records
