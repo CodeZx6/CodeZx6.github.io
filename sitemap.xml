@@ -21,4 +21,57 @@
   <url><loc>https://codezx6.github.io/papers/mcstl.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://codezx6.github.io/papers/urmdet-simfire.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://codezx6.github.io/papers/prevail.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/affective-computing.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/human-robot-interaction.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/llm-alignment-preference-learning.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/emotional-text-to-speech.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/speech-emotion-recognition.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/robot-facial-expression-generation.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/preference-ranking-reward-modeling.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/activation-steering.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/classifier-guidance.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/diffusion-flow-matching-tts.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/self-supervised-speech-representations.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/quaternion-neural-networks.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/phase-aware-speech-features.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/facial-expression-retargeting.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/3d-morphable-models-blendshapes.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/variational-disentanglement.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/emotional-speech-datasets-esd-crema-d-iemocap.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/expressive-humanoid-robots.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/spatio-temporal-data-mining.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/urban-computing.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/intelligent-transportation-systems.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/urban-flow-prediction.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/origin-destination-prediction.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/taxi-od-demand-prediction.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/metro-passenger-flow-prediction.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/masked-spatio-temporal-pretraining.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/spatio-temporal-contrastive-learning.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/auxiliary-task-multi-task-spatio-temporal.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/graph-convolution-traffic-prediction.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/attention-transformer-od-matrix.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/od-delay-correction.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/external-factors-urban-flow.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/taxibj-dataset.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/bikenyc-dataset.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/hzmetro-dataset.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/nyc-tod-dataset.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/hyperspectral-remote-sensing.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/hyperspectral-image-classification.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/cross-domain-few-shot-hyperspectral-classification.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/superpixel-segmentation-hyperspectral.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/spectral-spatial-transformer-hyperspectral.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/adversarial-domain-alignment.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/hyperspectral-benchmark-datasets.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/real-time-object-detection-yolo.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/plant-leaf-disease-detection.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/dyhead-dynamic-head-attention.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/iou-bounding-box-regression-loss.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/plantdoc-dataset.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/precision-agriculture-crop-disease.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/fire-and-smoke-detection.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/reliability-weighted-multimodal-fusion.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://codezx6.github.io/concepts/uncertainty-estimation-confidence-calibration.html</loc><lastmod>2026-12-18</lastmod></url>
 </urlset>
