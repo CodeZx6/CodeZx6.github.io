@@ -51,7 +51,7 @@
   "online_date": "2026-05-20",
   "cite_date": "2026",
   "arxiv": "2606.00066",
-  "oa_label": "Free to read on arXiv and OpenReview",
+  "oa_label": "Free to read on OpenReview",
   "keywords": [
    "emotional text-to-speech",
    "emotion control",
@@ -71,13 +71,12 @@
    "dblp": "https://dblp.org/rec/journals/corr/abs-2606-00066",
    "alphaXiv": "https://www.alphaxiv.org/abs/2606.00066"
   },
-  "doi": "10.48550/arXiv.2606.00066",
   "links": {
    "OpenReview": "https://openreview.net/forum?id=H6xBJ7xXPy",
    "Demo (Ameca robot videos)": "https://codezx6.github.io/duet-demo-fresh/"
   },
   "url": "https://codezx6.github.io/papers/duet.html",
-  "bibtex": "@inproceedings{zhang2026duet,\n  title        = {{DUET}: Unified Dual-Space Emotion Control for Diffusion and Flow-Matching Driven Text-to-Speech},\n  author       = {Zhang, Xu and Cao, Longbing and Wu, Zhangkai},\n  booktitle    = {Advances in Neural Information Processing Systems},\n  year         = {2026},\n  eprint       = {2606.00066},\n  archivePrefix= {arXiv},\n  url          = {https://openreview.net/forum?id=H6xBJ7xXPy}\n}",
+  "bibtex": "@inproceedings{zhang2026duet,\n  title        = {{DUET}: Unified Dual-Space Emotion Control for Diffusion and Flow-Matching Driven Text-to-Speech},\n  author       = {Zhang, Xu and Cao, Longbing and Wu, Zhangkai},\n  booktitle    = {Advances in Neural Information Processing Systems},\n  year         = {2026},\n  url          = {https://openreview.net/forum?id=H6xBJ7xXPy}\n}",
   "apa": "Zhang, X., Cao, L., & Wu, Z. (2026). DUET: Unified Dual-Space Emotion Control for Diffusion and Flow-Matching Driven Text-to-Speech. In Advances in Neural Information Processing Systems. https://openreview.net/forum?id=H6xBJ7xXPy"
  },
  {
