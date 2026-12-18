@@ -7,7 +7,7 @@ Preferred citation: the BibTeX on each paper page or at https://codezx6.github.i
 ## Topic overviews
 
 - [Facial expression and behavior modeling for digital avatars and expressive humanoid robots](https://codezx6.github.io/topics/humanoid-facial-expression.html): Expressive humanoid robots need facial expressions and behaviors that are controllable, robust and real-time on mechanical actuators, while digital avatars already offer rich, flexible facial semantics. The review by Zhang and Cao (ACM Computing Surveys, 2026) analyses this virtual-to-physical gap from a deployment-oriented perspective.
-- [Speech emotion recognition and emotional text-to-speech for humanoid robots](https://codezx6.github.io/topics/speech-emotion.html): Two 2026 arXiv papers address both directions of affective speech: recognising emotion in speech (PhysioSER; Zhang et al., 2026) and generating emotional speech (DUET; Zhang et al., 2026). Both methods are designed as plug-and-play frameworks that keep the pretrained model frozen, and both were deployed on a humanoid robot.
+- [Speech emotion recognition and emotional text-to-speech for humanoid robots](https://codezx6.github.io/topics/speech-emotion.html): Two 2026 papers address both directions of affective speech: recognising emotion in speech (PhysioSER; Zhang et al., arXiv 2026) and generating emotional speech (DUET; Zhang et al., NeurIPS 2026). Both methods are designed as plug-and-play frameworks that keep the pretrained model frozen, and both were deployed on a humanoid robot.
 - [Urban flow prediction with masked and contrastive spatio-temporal pre-training](https://codezx6.github.io/topics/urban-flow-prediction.html): Urban flow prediction forecasts future flows across city regions from historical flow data and supports services such as trip planning, congestion control, and public safety. Three papers (Zhang et al., CIKM 2023; Zhang et al., Knowledge-Based Systems 2023; Zhang et al., Neural Networks 2025) develop self-supervised spatio-temporal pre-training for this task.
 - [Origin-destination (OD) flow and demand prediction for metro and taxi systems](https://codezx6.github.io/topics/origin-destination-prediction.html): Origin-destination (OD) prediction forecasts the flow or demand between pairs of stations or regions, which supports real-time traffic management, vehicle dispatch, and resource allocation in intelligent transportation systems. Two papers (Yu et al., Expert Systems with Applications 2025; Gong et al., Expert Systems with Applications 2026) study this problem on metro and taxi data.
 - [Hyperspectral image classification: cross-domain few-shot learning and superpixel mutual enhancement](https://codezx6.github.io/topics/hyperspectral-image-classification.html): Two IEEE Transactions on Geoscience and Remote Sensing papers (Cao et al., 2024; Cao et al., 2025) study hyperspectral image (HSI) classification.
@@ -17,7 +17,7 @@ Preferred citation: the BibTeX on each paper page or at https://codezx6.github.i
 ## Papers
 
 - [Facial Expression and Behavior Modeling from Digital Avatars to Expressive Humanoid Robots: A Review](https://codezx6.github.io/papers/expressive-humanoid-faces-survey.html): Xu Zhang, Longbing Cao. ACM Computing Surveys (2026). DOI 10.1145/3856804. This ACM Computing Surveys review covers facial expression and behavior modeling for digital avatars and physical humanoid robots. It analyses the virtual-to-physical gap along three axes: modeling paradigms, expression control strategies, and deployment (parameter-to-actuator mapping, calibration, real-time operation), and reviews the datasets, metrics and benchmarks for expressive humanoids.
-- [DUET: Unified Dual-Space Emotion Control for Diffusion and Flow-Matching Driven Text-to-Speech](https://codezx6.github.io/papers/duet.html): Xu Zhang, Longbing Cao, Zhangkai Wu. arXiv:2606.00066 (2026). DOI 10.48550/arXiv.2606.00066. DUET adds emotion control to frozen diffusion and flow-matching TTS models by steering hidden states along a linearly decodable emotion direction and refining the mel estimate with emotion-recognizer gradients passed through a differentiable vocoder. With GradTTS on ESD it reaches 75.5% average emotion accuracy (strongest supervised baseline: 46.8%).
+- [DUET: Unified Dual-Space Emotion Control for Diffusion and Flow-Matching Driven Text-to-Speech](https://codezx6.github.io/papers/duet.html): Xu Zhang, Longbing Cao, Zhangkai Wu. NeurIPS 2026. DOI 10.48550/arXiv.2606.00066. DUET adds emotion control to frozen diffusion and flow-matching TTS models by steering hidden states along a linearly decodable emotion direction and refining the mel estimate with emotion-recognizer gradients passed through a differentiable vocoder. With GradTTS on ESD it reaches 75.5% average emotion accuracy (strongest supervised baseline: 46.8%).
 - [PhysioSER: Learning Physiology-Informed Vocal Spectrotemporal Representations for Speech Emotion Recognition](https://codezx6.github.io/papers/physioser.html): Xu Zhang, Longbing Cao, Runze Yang, Zhangkai Wu. arXiv:2602.13259 (2026). DOI 10.48550/arXiv.2602.13259. PhysioSER complements a frozen self-supervised (SSL) backbone with a compact physiology-informed branch that encodes vocal amplitude and phase features with quaternion convolutions, for speech emotion recognition. With frozen WavLM on CREMA-D, it raises weighted accuracy from 69.69% to 75.20%.
 - [DSTCN: Exploiting dynamic spatio-temporal correlations for origin-destination demand prediction](https://codezx6.github.io/papers/dstcn.html): Yongshun Gong, Piao Yu, Xu Zhang, Xinxin Zhang, Xiushan Nie, Haoliang Sun. Expert Systems with Applications, vol. 299, article 130095 (2026). DOI 10.1016/j.eswa.2025.130095. DSTCN (Dynamic Spatio-Temporal Correlation Network) forecasts origin-destination demand matrices with three modules: Glstm2D for origin- and destination-side demand trends, Simformer for Transformer-based spatial similarity across the OD matrix, and FF-TM for feature fusion and temporal modeling. On NYC-TOD2018 its MAE of 1.469 is 3.04% below the best baseline.
 - [S2CMEN: A Mutually Enhancement Network for Superpixel Segmentation and Classification of Hyperspectral Image](https://codezx6.github.io/papers/mutual-enhancement-hsi.html): Mengxin Cao, Yongmin Li, Xu Zhang, Guixin Zhao, Guohua Lv, Aimei Dong, Jinyong Cheng, Wei Li, Xiangjun Dong. IEEE Transactions on Geoscience and Remote Sensing, vol. 63, article 5524714 (2025). DOI 10.1109/TGRS.2025.3608942. S²CMEN (S2CMEN) is a hyperspectral image classification network in which superpixel segmentation and classification enhance each other through a unified loss, combining superpixel-based global spatial context with Spectral-Swin Transformer spectral features. It reaches 97.38% overall accuracy on Indian Pines.
@@ -28,6 +28,7 @@ Preferred citation: the BibTeX on each paper page or at https://codezx6.github.i
 - [ST-FCL: Spatio-temporal fusion and contrastive learning for urban flow prediction](https://codezx6.github.io/papers/st-csl.html): Xu Zhang, Yongshun Gong, Chengqi Zhang, Xiaoming Wu, Ying Guo, Wenpeng Lu, Long Zhao, Xiangjun Dong. Knowledge-Based Systems, vol. 282, article 111104 (2023). DOI 10.1016/j.knosys.2023.111104. ST-FCL predicts grid-level urban inflow and outflow by fusing temporal and spatial views, learned through contrastive pretraining, with an external-factor view. On the full TaxiBJ dataset it reaches RMSE 14.71, against 15.41 for the best baseline, ATFM.
 - [MC-STL: Mask- and Contrast-Enhanced Spatio-Temporal Learning for Urban Flow Prediction](https://codezx6.github.io/papers/mcstl.html): Xu Zhang, Yongshun Gong, Xinxin Zhang, Xiaoming Wu, Chengqi Zhang, Xiangjun Dong. CIKM 2023, pp. 3298–3307. DOI 10.1145/3583780.3614958. MC-STL pre-trains two encoders for urban flow prediction: a ViT encoder learns to reconstruct regions masked at different timestamps, and its attention weights also build a GCN adjacency matrix; a global-local cross-attention encoder learns a temporal-order contrastive task. It reaches RMSE 14.53 on full TaxiBJ.
 - [URMDet-SimFire: Trustworthy multimodal detection with uncertainty and reliability modeling for fire and smoke analytics](https://codezx6.github.io/papers/urmdet-simfire.html): Zhonghua Dang, Xu Zhang. Array, vol. 31, article 101124 (2026). DOI 10.1016/j.array.2026.101124. URMDet-SimFire is an uncertainty- and reliability-aware multimodal object detection framework for fire and smoke that reweights each input modality by its estimated reliability and calibrates each detection's confidence by its uncertainty. In simulation only, it raised F1 from 0.4348 (vision-only baseline) to 0.4638.
+- [PREVAIL: Disentangling Preference Distributions for Generative Ranking](https://codezx6.github.io/papers/prevail.html): Zhangkai Wu, Kaize Shi, Xu Zhang, Zhihong Cui, Longbing Cao. NeurIPS 2026. . PREVAIL (PREference VAriational dIsentangLement) makes embedding-level generative preference ranking separate preferred from rejected responses: it derives a unified class-conditional ELBO that exposes their latent entanglement, then trains PREVAIL-MI (class-separation objective) or PREVAIL-MMD (aggregate-matching objective) to synthesize ranking-preserving embedding pairs.
 
 ## Code
 
@@ -35,6 +36,7 @@ Preferred citation: the BibTeX on each paper page or at https://codezx6.github.i
 - [BiST-IF code](https://github.com/CodeZx6/BiST-IF): BiST-IF: Enhancing origin–destination flow prediction via bi-directional spatio-temporal inference and interconnected feature evolution
 - [ST-FCL code](https://github.com/CodeZx6/ST-CSL): ST-FCL: Spatio-temporal fusion and contrastive learning for urban flow prediction
 - [MC-STL code](https://github.com/CodeZx6/MCSTL): MC-STL: Mask- and Contrast-Enhanced Spatio-Temporal Learning for Urban Flow Prediction
+- [PREVAIL code](https://github.com/amasawa/PREVAIL): PREVAIL: Disentangling Preference Distributions for Generative Ranking
 
 ## Optional
 
@@ -130,7 +132,8 @@ APA: Zhang, X., & Cao, L. (2026). Facial Expression and Behavior Modeling from D
 ## DUET: Unified Dual-Space Emotion Control for Diffusion and Flow-Matching Driven Text-to-Speech
 
 Authors: Xu Zhang, Longbing Cao, Zhangkai Wu
-Venue: arXiv:2606.00066 (2026)
+Venue: NeurIPS 2026
+OpenReview: https://openreview.net/forum?id=H6xBJ7xXPy
 arXiv: https://arxiv.org/abs/2606.00066 (DOI 10.48550/arXiv.2606.00066)
 Page: https://codezx6.github.io/papers/duet.html
 Keywords: emotional text-to-speech, emotion control, diffusion-based TTS, flow-matching TTS, representation steering, classifier guidance, differentiable vocoder, humanoid robot
@@ -158,7 +161,7 @@ Baselines: 10 supervised emotional TTS systems: Qwen3-TTS, CosyVoice2, EmoVoice,
 Headline result: DUET + GradTTS reaches 75.5% average emotion accuracy on ESD, 28.7 points above the strongest baseline, Qwen3-TTS (46.8%)
 Stated limitations: Weaker on temporally concentrated emotions such as anger, because one uniform steering direction is applied across positions; categorical emotions only
 Robot deployment: Ameca humanoid robot, with phoneme-to-viseme lip synchronization and emotion-matched facial expression presets
-Publication and access: arXiv preprint arXiv:2606.00066 (cs.SD; eess.AS), v1 submitted 20 May 2026; free to read on arXiv under arXiv's non-exclusive distribution licence
+Publication and access: NeurIPS 2026 (Advances in Neural Information Processing Systems, poster; OpenReview H6xBJ7xXPy). Free to read on arXiv as arXiv:2606.00066 (cs.SD; eess.AS), v2 revised 4 Nov 2026, under arXiv's non-exclusive distribution licence
 
 Main results:
 - ESD test split, DUET plugged into frozen GradTTS, average over angry/happy/sad (Table 1): Average emotion accuracy = 75.5% (compared with Qwen3-TTS, strongest of 10 supervised baselines = 46.8%). Quote: "On ESD, DUET plugged into GradTTS achieves the best result of 75.5%, an absolute improvement of 28.7% over the strongest baseline Qwen3-TTS at 46.8%."
@@ -186,6 +189,9 @@ A: In a blind test, 20 listeners rated 36 samples on a 1-5 scale, comparing DUET
 Q: How is DUET different from EmoSteer-TTS?
 A: EmoSteer-TTS is a training-free method that steers flow-matching TTS with activation vectors and per-position SER selection, and the DUET authors state that prior TTS emotion steering has operated on DiT architectures only. DUET is applied to both diffusion backbones (GradTTS, ProDiff) and flow-matching backbones (F5-TTS, Matcha-TTS, StableTTS), and adds mel-space guidance through a differentiable vocoder. EmoSteer-TTS is not among the 10 baselines in Table 1, so the paper reports no direct numerical comparison with it.
 
+Q: Where was DUET published?
+A: DUET was accepted at NeurIPS 2026 (Advances in Neural Information Processing Systems) as a poster. The paper is on OpenReview (https://openreview.net/forum?id=H6xBJ7xXPy) and on arXiv as arXiv:2606.00066; robot demo videos are at https://codezx6.github.io/duet-demo-fresh/.
+
 中文标题: DUET：面向扩散与流匹配文本转语音的统一双空间情感控制
 中文摘要: 扩散与流匹配 TTS 往往缺乏显式情感控制。本文发现情感是冻结隐状态中的线性可解码方向，与说话人身份近乎正交。DUET 在每个去噪步结合隐状态操控与梅尔谱空间引导（梯度经可微分声码器反传），无需重训模型。在 5 个冻结骨干、3 个数据集上，4 个骨干平均情感准确率超过全部 10 个有监督基线（ESD 上 75.5% 对 46.8%）；主观情感恰当性最高，自然度低于 Qwen3-TTS。
 
@@ -200,20 +206,18 @@ Abstract: Diffusion and flow-matching based text-to-speech (TTS) models excel in
 
 BibTeX:
 ```bibtex
-@article{zhang2026duet,
+@inproceedings{zhang2026duet,
   title        = {{DUET}: Unified Dual-Space Emotion Control for Diffusion and Flow-Matching Driven Text-to-Speech},
   author       = {Zhang, Xu and Cao, Longbing and Wu, Zhangkai},
-  journal      = {arXiv preprint arXiv:2606.00066},
+  booktitle    = {Advances in Neural Information Processing Systems},
   year         = {2026},
   eprint       = {2606.00066},
   archivePrefix= {arXiv},
-  primaryClass = {cs.SD},
-  doi          = {10.48550/arXiv.2606.00066},
-  url          = {https://arxiv.org/abs/2606.00066}
+  url          = {https://openreview.net/forum?id=H6xBJ7xXPy}
 }
 ```
 
-APA: Zhang, X., Cao, L., & Wu, Z. (2026). DUET: Unified Dual-Space Emotion Control for Diffusion and Flow-Matching Driven Text-to-Speech. arXiv. https://doi.org/10.48550/arXiv.2606.00066
+APA: Zhang, X., Cao, L., & Wu, Z. (2026). DUET: Unified Dual-Space Emotion Control for Diffusion and Flow-Matching Driven Text-to-Speech. In Advances in Neural Information Processing Systems. https://openreview.net/forum?id=H6xBJ7xXPy
 
 ---
 
@@ -1115,6 +1119,66 @@ BibTeX:
 ```
 
 APA: Dang, Z., & Zhang, X. (2026). URMDet-SimFire: Trustworthy multimodal detection with uncertainty and reliability modeling for fire and smoke analytics. Array, 31, Article 101124. https://doi.org/10.1016/j.array.2026.101124
+
+---
+
+## PREVAIL: Disentangling Preference Distributions for Generative Ranking
+
+Authors: Zhangkai Wu, Kaize Shi, Xu Zhang, Zhihong Cui, Longbing Cao
+Venue: NeurIPS 2026
+OpenReview: https://openreview.net/forum?id=IBAEjexlXH
+Code: https://github.com/amasawa/PREVAIL
+Page: https://codezx6.github.io/papers/prevail.html
+Keywords: preference ranking, generative ranking, reward modeling, variational disentanglement, class-conditional ELBO, embedding-space data synthesis, mutual information, maximum mean discrepancy, LLM alignment, response selection
+
+TL;DR: PREVAIL (PREference VAriational dIsentangLement) makes embedding-level generative preference ranking separate preferred from rejected responses: it derives a unified class-conditional ELBO that exposes their latent entanglement, then trains PREVAIL-MI (class-separation objective) or PREVAIL-MMD (aggregate-matching objective) to synthesize ranking-preserving embedding pairs.
+
+Task: preference ranking; generative preference ranking; reward modeling; response selection; LLM preference learning
+Method: variational autoencoder; class-conditional ELBO; mutual information objective; maximum mean discrepancy (MMD); embedding-space data synthesis; latent disentanglement
+中文: 偏好排序; 生成式排序; 奖励模型; 变分推断; 大模型对齐; 回答选择
+
+Task: Preference ranking of language-model responses (selecting the preferred response to a prompt)
+Full name: PREVAIL = PREference VAriational dIsentangLement
+Approach: Embedding-level generative preference ranking with a unified class-conditional ELBO; synthesizes preferred/rejected embedding pairs that keep ranking semantics
+Variants: PREVAIL-MI (deep class-separation objective) and PREVAIL-MMD (probabilistic aggregate-matching objective)
+Publication and access: NeurIPS 2026 poster (Advances in Neural Information Processing Systems); free to read on OpenReview (IBAEjexlXH)
+Code: https://github.com/amasawa/PREVAIL
+
+Q: What does PREVAIL stand for?
+A: PREVAIL stands for PREference VAriational dIsentangLement, a framework for generative preference ranking (NeurIPS 2026).
+
+Q: What problem does PREVAIL address?
+A: Generative preference ranking that works in embedding space can learn a distribution in which preferred and rejected responses are entangled, so the synthetic samples it generates are ambiguous and weaken the ranking boundary. PREVAIL learns a preference-disentangled embedding distribution instead.
+
+Q: What is the difference between PREVAIL-MI and PREVAIL-MMD?
+A: Both come from decomposing a unified class-conditional ELBO. PREVAIL-MI adds a deep class-separation objective; PREVAIL-MMD adds a probabilistic aggregate-matching objective. Both synthesize data pairs that preserve ranking semantics.
+
+Q: Is the code for PREVAIL available?
+A: Yes, at https://github.com/amasawa/PREVAIL.
+
+中文标题: PREVAIL：面向生成式排序的偏好分布解耦
+中文摘要: 在嵌入空间做生成式偏好排序效率高，但若缺少显式的偏好条件分离，学到的分布会把被偏好与被拒绝的回答纠缠在一起，生成模糊的合成样本、削弱排序边界。PREVAIL 用统一的类条件 ELBO 刻画嵌入级生成式偏好排序，并分解该目标以揭示两类嵌入的潜在纠缠，进而给出两种变体：PREVAIL-MI（深度类别分离目标）与 PREVAIL-MMD（概率聚合匹配目标），合成保持排序语义的数据对。论文发表于 NeurIPS 2026。
+
+Key points:
+- Generative preference ranking in embedding space is efficient, but without preference-conditioned separation the learned distribution entangles preferred and rejected responses and yields ambiguous synthetic samples.
+- PREVAIL formulates embedding-level generative ranking with a unified class-conditional ELBO and decomposes it to expose the latent entanglement between preferred and rejected embeddings.
+- Two variants follow from the derivation: PREVAIL-MI with a deep class-separation objective and PREVAIL-MMD with a probabilistic aggregate-matching objective.
+- Accepted as a poster at NeurIPS 2026; the abstract reports improved preference ranking and generated embeddings that help downstream response selection.
+
+Abstract: Preference ranking modeling is important for selecting and adapting language-model responses to human preferences. Compared with deterministic ranking methods, generative preference ranking models the prompt-response data distribution, providing richer uncertainty characterization and sample diversity for learning a more expressive ranking boundary. Recent work improves modeling efficiency by shifting generative preference ranking from textual space to embedding space, but without explicit preference-conditioned separation, the learned embedding distribution may still entangle preferred and rejected responses, producing ambiguous synthetic samples that weaken the ranking boundary. To address this issue, we propose PREVAIL, a PREference VAriational dIsentangLement framework for generative ranking. PREVAIL formulates embedding-level generative preference ranking with a unified class-conditional ELBO and decomposes this optimization objective to expose the encoded latent entanglement between preferred and rejected embeddings. This derivation motivates two practical preference-aware generation variants: PREVAIL-MI, involving a deep class-separation objective, and PREVAIL-MMD, featuring a probabilistic aggregate-matching objective. Both variants learn a preference-disentangled embedding data distribution and synthesize data pairs that preserve ranking semantics for the generative ranking boundary. Experiments show that PREVAIL improves preference ranking performance and produces useful generated embeddings for downstream response selection. Code is available at https://github.com/amasawa/PREVAIL.
+
+BibTeX:
+```bibtex
+@inproceedings{wu2026prevail,
+  title        = {{PREVAIL}: Disentangling Preference Distributions for Generative Ranking},
+  author       = {Wu, Zhangkai and Shi, Kaize and Zhang, Xu and Cui, Zhihong and Cao, Longbing},
+  booktitle    = {Advances in Neural Information Processing Systems},
+  year         = {2026},
+  url          = {https://openreview.net/forum?id=IBAEjexlXH}
+}
+```
+
+APA: Wu, Z., Shi, K., Zhang, X., Cui, Z., & Cao, L. (2026). PREVAIL: Disentangling Preference Distributions for Generative Ranking. In Advances in Neural Information Processing Systems. https://openreview.net/forum?id=IBAEjexlXH
 
 ---
 
